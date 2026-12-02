@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Can a Team of Trees Beat One Tree?</title>
+
+    <style>
+        :root {
+            --background: #f5f7fa;
+            --surface: #ffffff;
+            --primary: #18324b;
+            --accent: #426b80;
+            --text: #334155;
+            --muted: #64748b;
+            --border: #e2e8f0;
+            --tag-background: #eaf0f5;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                         Arial, sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 5px;
+        }
+
+        .container {
+            max-width: 1000px;
+            width: 90%;
+            margin: 0 auto;
+        }
+
+        /* Header */
+
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 70px 0;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #dbe5ef;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 28px;
+            transition: color 0.2s ease;
+        }
+
+        .back-link:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .back-link:focus-visible {
+            outline-color: white;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 3.8rem);
+            line-height: 1.15;
+            letter-spacing: -1.5px;
+            margin-bottom: 16px;
+        }
+
+        /* Main sections */
+
+        main {
+            padding: 50px 0 65px;
+        }
+
+        .project-content {
+            display: grid;
+            gap: 18px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            box-shadow: 0 3px 12px rgba(24, 50, 75, 0.04);
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.65rem;
+            letter-spacing: -0.5px;
+            margin-bottom: 22px;
+        }
+
+        h2::after {
+            content: "";
+            display: block;
+            width: 42px;
+            height: 3px;
+            background: var(--accent);
+            border-radius: 2px;
+            margin-top: 9px;
+        }
+
+        .card p {
+            font-size: 1.02rem;
+        }
+
+        /* Tools */
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+        }
+
+        .skill-tag {
+            background: var(--tag-background);
+            color: var(--primary);
+            border: 1px solid #dce5ed;
+            border-radius: 7px;
+            padding: 8px 15px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            overflow-wrap: anywhere;
+        }
+
+        /* Responsive layout */
+
+        @media (max-width: 650px) {
+            header {
+                padding: 45px 0;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .back-link {
+                font-size: 0.8rem;
+                margin-bottom: 22px;
+            }
+
+            main {
+                padding: 35px 0 45px;
+            }
+
+            h2 {
+                font-size: 1.45rem;
+            }
+
+            .card {
+                padding: 22px;
+            }
+
+            .card p {
+                font-size: 0.95rem;
+            }
+
+            .skill-tag {
+                font-size: 0.8rem;
+                padding: 7px 12px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <div class="container">
+
+            <a class="back-link" href="../index.html">
+                &larr; Back to my portfolio
+            </a>
+
+            <h1>Can a Team of Trees Beat One Tree?</h1>
+
+        </div>
+    </header>
+
+    <!-- PROJECT CONTENT -->
+
+    <main class="container">
+
+        <div class="project-content">
+
+            <!-- BUSINESS QUESTION -->
+
+            <section class="card">
+                <h2>The Business Question</h2>
+
+                <p>
+                    Can we predict customer churn more accurately
+                    than with a single decision tree?
+                </p>
+            </section>
+
+            <!-- WHAT I DID -->
+
+            <section class="card">
+                <h2>What I Did</h2>
+
+                <p>
+                    I trained a <strong>random forest</strong>:
+                    hundreds of decision trees that each vote,
+                    and the majority wins.
+                </p>
+            </section>
+
+            <!-- WHAT I FOUND -->
+
+            <section class="card">
+                <h2>What I Found</h2>
+
+                <p>
+                    The forest was <strong>more accurate on new
+                    customers than one tree</strong>, because the
+                    trees' mistakes cancel out.
+                </p>
+            </section>
+
+            <!-- WHY IT MATTERS -->
+
+            <section class="card">
+                <h2>Why It Matters</h2>
+
+                <p>
+                    Better predictions mean the company calls
+                    the right customers and wastes less money.
+                </p>
+            </section>
+
+            <!-- TOOLS -->
+
+            <section class="card">
+                <h2>Tools</h2>
+
+                <ul class="skills-list">
+                    <li class="skill-tag">Python</li>
+                    <li class="skill-tag">
+                        scikit-learn (RandomForestClassifier)
+                    </li>
+                </ul>
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
